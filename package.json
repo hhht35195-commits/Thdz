@@ -1,0 +1,30 @@
+{
+  "name": "sunwin-tx-collector-vip",
+  "version": "5.0.0",
+  "description": "SUNWIN TX Collector VIP - Thu thập dữ liệu và dự đoán kết quả Tài Xỉu với thuật toán V5",
+  "main": "cchothh.js",
+  "scripts": {
+    "start": "node cchothh.js",
+    "dev": "nodemon cchothh.js"
+  },
+  "keywords": [
+    "sunwin",
+    "tai-xiu",
+    "collector",
+    "prediction",
+    "vip",
+    "crypto",
+    "tx"
+  ],
+  "author": "TX LogicPen V5 VIP",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
